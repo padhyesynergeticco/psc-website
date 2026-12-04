@@ -70,9 +70,7 @@ export default function GoshrutiPage() {
               </li>)}
             </ul>
           </div>
-
-          <div className="gs-story">
-            <div className="gs-offer-section">
+           <div className="gs-offer-section">
              <div className="gs-promise-panel">
               <div>
                 <h2>About our <em>dhoop</em></h2>
@@ -82,6 +80,8 @@ export default function GoshrutiPage() {
               <ul>{details.map(item => <li key={item}><Check size={17} aria-hidden="true" />{item}</li>)}</ul>
               </div>
             </div>
+
+          <div className="gs-story">
             <div className="gs-story-heading">
               <h2>The meaning of <em>&lsquo;Go&rsquo;</em></h2>
             </div>
