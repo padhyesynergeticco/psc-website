@@ -72,6 +72,16 @@ export default function GoshrutiPage() {
           </div>
 
           <div className="gs-story">
+            <div className="gs-offer-section">
+             <div className="gs-promise-panel">
+              <div>
+                <h2>About our <em>dhoop</em></h2>
+                    <p>Dhoop is a traditional Indian incense, lit during daily puja, festivals, meditation and quiet moments at home. Its fragrance helps create a calm, welcoming atmosphere.</p>
+                      <p>How to use: place the stick in a dhoop holder, light the tip, then gently blow out the flame and let it smoulder. Keep it on a heat-safe surface, away from children, pets and curtains. Never leave it unattended.</p>
+              </div>
+              <ul>{details.map(item => <li key={item}><Check size={17} aria-hidden="true" />{item}</li>)}</ul>
+              </div>
+            </div>
             <div className="gs-story-heading">
               <h2>The meaning of <em>&lsquo;Go&rsquo;</em></h2>
             </div>
