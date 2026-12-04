@@ -21,6 +21,12 @@ const flavours = [
 ]
 const promise = ['Made from cow dung and natural ingredients', 'Herbs and flowers for fragrance', 'Handmade in small batches', 'Paper-based packaging']
 const alsoComing = ['Dhoop cones', 'Gau soap', 'Havan samidha', 'Cow dung cakes', 'Diyas']
+const details = [
+  '30 dhoop sticks in each box',
+  'Ingredients: pure herbs, flowers and essential oils',
+  'No charcoal',
+  'No phthalates',
+]
 
 const phone = site.phone.replace(/\D/g, '')
 const whatsapp = (text: string) => `https://wa.me/${phone}?text=${encodeURIComponent(text)}`
