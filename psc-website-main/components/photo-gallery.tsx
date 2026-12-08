@@ -1,6 +1,26 @@
 import { Award, Users } from 'lucide-react'
 import { galleryPhotos } from '@/lib/gallery'
+import { useState } from "react";
 
+export default function ProductGallery({ images, alt }: { images: string[]; alt: string }) {
+  const [i, setI] = useState(0);
+  return (
+    <div className="gs-gallery">
+      <img className="gs-gallery-main" src={images[i]} alt={alt} width={800} height={800} />
+      {images.length > 1 && (
+        <div className="gs-gallery-thumbs">
+          {images.map((src, idx) => (
+            <button key={src} type="button" onClick={() => setI(idx)}
+              aria-label={`Show image ${idx + 1}`}
+              className={idx === i ? "is-active" : ""}>
+              <img src={src} alt="" width={80} height={80} />
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 const groups = [
   { key: 'client' as const, title: 'Client photos', Icon: Users },
   { key: 'award' as const, title: 'Awards & recognition', Icon: Award },
