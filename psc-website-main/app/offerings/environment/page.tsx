@@ -42,7 +42,7 @@ export default function GoshrutiPage() {
                 <img className="gs-hero-logo" src="/goshruti-logo.jpg" alt="GOSHRUTI emblem" width={96} height={96} />
                 <h1>GOSHRUTI</h1>
                 <p className="gs-tagline">Tradition. Nature. <em>Timeless Living.</em></p>
-                <p className="gs-marathi" lang="mr">परंपरेचा वारसा, निसर्गाचा ठेवा</p>
+                <p className="gs-marathi" lang="mr">वारस परंपरेचाा, ठेवा निसर्गाचा</p>
                 <p className="gs-intro">Our nature-inspired brand, rooted in Indian tradition. Pre-booking is now open for GOSHRUTI dhoop in six flavours.</p>
                 <div className="env-soon-actions gs-actions">
                   <a className="button" href={whatsapp('Hello Goshruti, I would like to pre-book dhoop.')} target="_blank" rel="noopener noreferrer">Pre-book on WhatsApp <ArrowRight size={17} /></a>
