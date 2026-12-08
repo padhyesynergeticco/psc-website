@@ -1,6 +1,8 @@
 // Edit your business details in one place. Empty values are hidden on the site.
 export const site = {
   name: 'Padhye Synergetic Company',
+  // Public website address (used for sharing previews and Google product data).
+  url: 'https://www.padhyesynergetic.co.in',
   email: 'padhyesynergetic.co@gmail.com',
   phone: '+91 91727 50077',
   address: 'Baner, Pune, Maharashtra',

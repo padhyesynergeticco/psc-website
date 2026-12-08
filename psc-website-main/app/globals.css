@@ -417,3 +417,76 @@ a.info-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-elevated
 .gs-landing .gs-flavour-card .button:hover { background:#24533f; }
 .gs-contact-new a { white-space:nowrap; }
 @media (max-width:860px) { .gs-hero-photo { max-width:420px; margin:auto; } .gs-hero-logo { margin:0 auto 8px; } .gs-story { grid-template-columns:1fr; } .gs-promise-panel { grid-template-columns:1fr; gap:24px; } .gs-flavour-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; } .gs-flavour-card { padding:16px 12px; gap:12px; } .gs-flavour-card h3 { font-size:15px; } }
+
+/* GOSHRUTI product pages (/offerings/environment/<flavour>) */
+.gs-landing.gs-pdp { overflow:visible; padding-bottom:40px; }
+.gs-flavour-link { display:flex; flex-direction:column; align-items:center; gap:16px; width:100%; color:inherit; text-decoration:none; }
+.gs-flavour-link:hover h3 { text-decoration:underline; text-underline-offset:4px; }
+.gs-pdp-top { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,5vw,72px); align-items:start; padding:44px 0 56px; }
+.gs-gallery { display:grid; gap:14px; }
+.gs-gallery-main { display:grid; place-items:center; aspect-ratio:1; padding:clamp(18px,4vw,40px); border-radius:20px; background:#f8f2e4; box-shadow:0 22px 60px rgba(0,0,0,.24); }
+.gs-gallery-main img { display:block; width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 14px 16px rgba(60,40,15,.28)); }
+.gs-gallery-thumbs { display:flex; flex-wrap:wrap; gap:10px; }
+.gs-gallery-thumbs button { width:68px; height:68px; padding:6px; border:2px solid transparent; border-radius:12px; background:#f8f2e4; cursor:pointer; }
+.gs-gallery-thumbs button.is-active { border-color:#e5cf91; }
+.gs-gallery-thumbs img { display:block; width:100%; height:100%; object-fit:contain; }
+.gs-pdp-buy h1 { margin:14px 0 6px; color:#fff; font-size:clamp(34px,5vw,56px); font-weight:800; line-height:1.05; letter-spacing:-.045em; }
+.gs-pdp-tagline { margin:0; color:#f3e7c8; font-size:17px; line-height:1.6; }
+.gs-pdp-rating-link { display:inline-block; margin-top:12px; color:#e4cb8c; font-size:14px; text-decoration:underline; text-underline-offset:3px; }
+.gs-pdp-price { margin:22px 0 0; color:#fff; font-size:clamp(28px,3.4vw,38px); font-weight:700; letter-spacing:-.03em; }
+.gs-pdp-price span { margin-left:12px; color:rgba(255,255,255,.65); font-size:14px; font-weight:400; letter-spacing:0; }
+.gs-pdp-note { display:flex; align-items:center; gap:10px; margin:10px 0 0; color:#f4e8c8; font-size:13px; font-weight:600; }
+.gs-pdp-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+.gs-pdp-points { display:grid; gap:12px; margin:28px 0 0; padding:24px 0 0; list-style:none; border-top:1px solid rgba(238,224,190,.24); }
+.gs-pdp-points li { display:flex; align-items:center; gap:12px; color:rgba(255,255,255,.85); font-size:14px; }
+.gs-pdp-points li svg { flex:0 0 auto; color:#d9bd78; }
+.gs-pdp-section { padding:44px 0 8px; border-top:1px solid rgba(238,224,190,.24); }
+.gs-pdp-section + .gs-pdp-section { margin-top:36px; }
+.gs-pdp-section h2 { margin:0 0 14px; color:#fff; font-size:clamp(24px,3vw,32px); letter-spacing:-.03em; }
+.gs-pdp-section > p { max-width:760px; margin:0; color:rgba(255,255,255,.8); font-size:15px; line-height:1.85; }
+.gs-pdp-steps { display:grid; gap:10px; max-width:760px; margin:0; padding-left:22px; color:rgba(255,255,255,.8); font-size:15px; line-height:1.7; }
+.gs-pdp-sticky { display:none; }
+
+/* Reviews */
+.gs-rv { display:grid; grid-template-columns:minmax(180px,.35fr) minmax(0,1fr); gap:clamp(24px,4vw,56px); align-items:start; }
+.gs-rv-summary { display:grid; gap:6px; justify-items:start; }
+.gs-rv-avg { margin:0; color:#fff; font-size:48px; font-weight:800; line-height:1; letter-spacing:-.04em; }
+.gs-rv-avg span { color:rgba(255,255,255,.6); font-size:16px; font-weight:400; }
+.gs-rv-count,.gs-rv-empty { margin:0; color:rgba(255,255,255,.72); font-size:14px; line-height:1.6; }
+.gs-stars { display:inline-flex; gap:2px; color:rgba(255,255,255,.3); }
+.gs-stars svg.on { color:#e5cf91; fill:#e5cf91; }
+.gs-rv-list { display:grid; gap:14px; }
+.gs-rv-item { padding:18px 20px; border:1px solid rgba(231,215,173,.22); border-radius:14px; background:rgba(255,255,255,.055); }
+.gs-rv-head { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; }
+.gs-rv-head strong { color:#fff; font-size:14px; }
+.gs-rv-head time { color:rgba(255,255,255,.55); font-size:12px; }
+.gs-rv-item p { margin:10px 0 0; color:rgba(255,255,255,.82); font-size:14px; line-height:1.75; overflow-wrap:anywhere; }
+.gs-rv-form { display:grid; gap:16px; max-width:640px; margin-top:36px; padding:28px; border:1px solid rgba(225,207,158,.28); border-radius:18px; background:linear-gradient(120deg,rgba(219,192,128,.12),rgba(255,255,255,.035)); }
+.gs-rv-form h3 { margin:0; color:#fff; font-size:20px; }
+.gs-rv-form label { display:grid; gap:6px; color:rgba(255,255,255,.85); font-size:13px; font-weight:600; }
+.gs-rv-form input,.gs-rv-form textarea { width:100%; padding:12px 14px; border:1px solid rgba(231,215,173,.35); border-radius:10px; background:rgba(0,0,0,.18); color:#fff; font:inherit; font-size:14px; font-weight:400; }
+.gs-rv-form input::placeholder,.gs-rv-form textarea::placeholder { color:rgba(255,255,255,.45); }
+.gs-rv-form input:focus,.gs-rv-form textarea:focus { outline:2px solid #e5cf91; outline-offset:1px; }
+.gs-rv-form small { color:rgba(255,255,255,.6); font-size:12px; line-height:1.6; }
+.gs-rv-form .button { justify-self:start; }
+.gs-rv-form .button:disabled { opacity:.6; cursor:not-allowed; }
+.gs-rv-rate { margin:0; padding:0; border:0; }
+.gs-rv-rate legend { padding:0; margin-bottom:6px; color:rgba(255,255,255,.85); font-size:13px; font-weight:600; }
+.gs-rv-rate-stars { display:flex; gap:4px; }
+.gs-rv-rate-stars button { padding:2px; border:0; background:none; color:rgba(255,255,255,.35); cursor:pointer; }
+.gs-rv-rate-stars button.on { color:#e5cf91; }
+.gs-rv-rate-stars button.on svg { fill:#e5cf91; }
+.gs-rv-error { margin:0; color:#ffb4a8; font-size:13px; }
+.gs-rv-trap { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+.gs-rv-thanks p { margin:0; color:rgba(255,255,255,.8); font-size:14px; }
+
+@media (max-width:860px) {
+  .gs-pdp-top { grid-template-columns:1fr; padding:30px 0 40px; }
+  .gs-rv { grid-template-columns:1fr; }
+}
+@media (max-width:799px) {
+  /* Sticky Pre-book bar at the bottom of the product page. Right margin leaves room for the floating WhatsApp button. */
+  .gs-pdp-sticky { position:sticky; bottom:14px; z-index:40; display:flex; margin:24px 92px 0 16px; box-shadow:0 8px 24px rgba(0,0,0,.35); }
+  .gs-pdp-actions .button { flex:1 1 auto; }
+  .gs-rv-form { padding:22px 18px; }
+}

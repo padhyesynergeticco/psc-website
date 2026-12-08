@@ -1,11 +1,25 @@
 
 "use client";
 
+import { usePathname } from "next/navigation";
+import { getGoshrutiProduct } from "@/lib/goshruti-products";
+
 export default function WhatsAppButton() {
   const phone = "919172750077";
+  const pathname = usePathname() || "/";
 
-  const message =
-    "Hello Padhye Synergetic, I would like to know more about your financial services.";
+  // GOSHRUTI pages send a GOSHRUTI message; every other page keeps the financial services message.
+  const isGoshruti = pathname.startsWith("/offerings/environment");
+  const product = isGoshruti
+    ? getGoshrutiProduct(pathname.split("/")[3] || "")
+    : undefined;
+
+  const message = product
+    ? `Hello Goshruti, I would like to know more about ${product.name} Dhoop.`
+    : isGoshruti
+      ? "Hello Goshruti, I would like to know more about your dhoop."
+      : "Hello Padhye Synergetic, I would like to know more about your financial services.";
+  const brand = isGoshruti ? "Goshruti" : "Padhye Synergetic";
 
   const whatsappLink =
     `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
@@ -15,7 +29,7 @@ export default function WhatsAppButton() {
       href={whatsappLink}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Padhye Synergetic on WhatsApp"
+      aria-label={`Chat with ${brand} on WhatsApp`}
       title="Chat with us on WhatsApp"
       style={{
         position: "fixed",
