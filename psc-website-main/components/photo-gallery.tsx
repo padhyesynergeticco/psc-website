@@ -1,5 +1,6 @@
 import { Award, Users } from 'lucide-react'
 import { galleryPhotos } from '@/lib/gallery'
+"use client";
 import { useState } from "react";
 
 export default function ProductGallery({ images, alt }: { images: string[]; alt: string }) {
