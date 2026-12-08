@@ -1,9 +1,5 @@
 'use client'
-
 import { useState } from 'react'
-
-// Main image plus clickable thumbnails. Thumbnails only show when a product has more than one image.
-// Clicking the main image opens the full-size photo in a new tab (same behaviour as the Photos gallery).
 export default function ProductGallery({ images, alt }: { images: string[]; alt: string }) {
   const [i, setI] = useState(0)
   return (
