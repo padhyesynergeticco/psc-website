@@ -91,7 +91,7 @@ export default async function GoshrutiProductPage({ params }: Props) {
                 <a className="gs-pdp-rating-link" href="#reviews">See customer reviews</a>
 
                 <p className="gs-pdp-price">
-                  {p.price ? `₹${p.price}` : 'Price on WhatsApp'}
+                  {p.price ? `₹${p.price}` : '149'}
                   <span>{p.packSize} per box</span>
                 </p>
                 <p className="gs-pdp-note"><span className="gs-coming-dot" aria-hidden="true" /> Pre-booking is open</p>
