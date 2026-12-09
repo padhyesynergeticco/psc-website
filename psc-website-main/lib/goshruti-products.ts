@@ -1,9 +1,15 @@
+// GOSHRUTI dhoop products. Add, remove or reorder items here and every page updates.
+// - `id` is the URL (/offerings/environment/<id>) and the image name (/public/goshruti/<id>.webp).
+// - `images`: first image is the main one. Drop extra photos in /public/goshruti/ and list them here.
+// - `price`, `tagline`, `description` are optional. Leave them out and the page shows safe defaults
+//   ("Price on WhatsApp", a generic line, a generic description).
+
 export type GoshrutiProduct = {
   id: string
   name: string
   images: string[]
   packSize: string
-  price?: number 
+  price?: number // in rupees; leave out to show "Price on WhatsApp"
   tagline?: string
   description?: string
 }

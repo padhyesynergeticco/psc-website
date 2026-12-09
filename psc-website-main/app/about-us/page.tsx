@@ -41,7 +41,7 @@ const principles = [
   { title: 'Who we serve', text: 'Our resources are designed for young professionals, families, entrepreneurs, investors, retirees and eligible NRIs with financial interests in India.' },
 ]
 
-const founderFocus = ['Investments', 'Insurance planning', 'Structured products', 'Bonds', 'Long-term wealth strategies']
+const founderFocus = ['Financial planning', 'Loans', 'Investments', 'Insurance planning', 'Structured products', 'Bonds', 'Long-term wealth strategies']
 const founderPhoto = '/founder.jpg'
 
 export default function AboutUsPage() {
@@ -60,7 +60,7 @@ export default function AboutUsPage() {
           <small>Padhye Synergetic Company</small>
         </div>
         <div className="founder-body">
-          <p>Mr. Madhav Padhye is the Founder of Padhye Synergetic Company. With decades of strong financial knowledge and practical market experience, he specialises in investments, insurance planning, structured products, bonds, and long-term wealth strategies.</p>
+          <p>Mr. Madhav Padhye is the Founder of Padhye Synergetic Company. With decades of strong financial knowledge and practical market experience, he specialises in financial planning, loans, investments, insurance planning, structured products, bonds, and long-term wealth strategies.</p>
           <p>Madhav&apos;s leadership is rooted in honesty, transparency, and delivering well-researched, personalised financial solutions. He oversees the strategic direction of PSC, ensuring every service is delivered with expertise, discipline, and focus on long-term client value.</p>
           <div className="founder-focus"><span className="footer-label">Areas of expertise</span><ul>{founderFocus.map(f => <li key={f}><Check size={14} />{f}</li>)}</ul></div>
         </div>
